@@ -1,0 +1,808 @@
+*
+{
+
+    box-sizing: border-box;
+    color: darkgreen;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body
+{
+
+    background-color: #ffffcd;
+    margin: 0;
+
+}
+
+/* nav bar */
+.navbar-container
+{
+
+    width: 100%;
+    background: #ffffcd;
+    padding: 10px 15px;
+    position: sticky;
+    top: 0;
+
+}
+
+#navbar-logo
+{
+
+    overflow: hidden;
+    width: 65px;
+
+}
+
+.navbar-pages
+{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.navbar-nav
+{
+
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+
+}
+
+.navbar-menus,
+.navbar-user
+{
+
+    list-style: none;
+    display: flex;
+    padding-top: 5px;
+
+}
+
+.navbar-menu
+{
+
+    margin: 0px 15px;
+
+}
+
+.navbar-menu a
+{
+
+    padding: 5px 0;
+    text-decoration: none;
+
+}
+
+.navbar-menu a:hover,
+.navbar-menu a:active
+{
+
+    border-bottom: 5px solid #FFD500;
+
+}
+
+.navbar-menu_bg a
+{
+
+    background: #07935c;
+    color: #ffffcd;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+
+}
+
+.navbar-dropdown
+{
+
+    display: none;
+    position: absolute;
+    background-color: #ffffcd;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+
+}
+
+.dropdown:hover .navbar-dropdown
+{
+
+    display: block;
+
+}
+
+.navbar-dropdown a
+{
+
+    padding: 12px 16px;
+    display:  block;
+    text-align: left;
+
+}
+
+.navbar-dropdown a:hover
+{
+
+    background-color: #ffffcdb6;
+
+}
+
+/* homepage */
+#homepage
+{
+
+    background: url("images/Background.jpg") no-repeat center center;
+    background-size: cover;
+    width: 99%;
+    height: 1000px;
+    padding: 150px;
+    margin: auto;
+
+}
+
+#homepage-details
+{
+
+    float: left;
+    padding: 50px 50px 100px 50px;
+    background: #ffffcdb6;
+
+}
+
+#bottom-right
+{
+
+    float: right;
+    padding: 150px 15px 100px 100px;
+
+}
+
+#homepage-contact
+{
+
+    padding: 25px 50px 35px 20px;
+    background: #ffffcdb6;
+
+}
+
+.title
+{
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-style: italic;
+    font-weight: 700;
+    color: #ffffcd;
+
+}
+
+.content
+{
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    color: #008d36;
+    padding-left: 20px;
+    font-size: 20px;
+
+}
+
+#homepage h1
+{
+
+    font-size: 60px;
+    color: #008d36;
+
+}
+
+#homepage h2
+{
+
+    padding-left: 50px;
+    font-size: 25px;
+
+}
+
+#homepage h3
+{
+
+    font-size: 30px;
+    color: #008d36;
+
+}
+
+button,
+input[type="submit"],
+input[type="reset"]
+{
+
+    color: #07935c;
+    font-size: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: #ffffcd;
+    padding: 10px 20px;
+    box-shadow: 5px 5px #07935c;
+    transition: all 0.5s;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 20px;
+
+}
+
+button:hover
+{
+
+    padding-right: 30px;
+
+}
+
+/* headers */
+#page-title
+{
+
+    width: 100%;
+    text-align: center;
+    background: #008d36;
+    padding: 25px;
+    display: block;
+    margin: 0;
+
+}
+
+#second-title
+{
+
+    width: 99%;
+    text-align: center;
+    background: #008d36;
+    padding: 15px;
+    display: block;
+    margin: auto;
+    color: #ffffcd;
+    font-style: italic;
+    font-size: 30px;
+    border-radius: 50px;
+
+}
+
+/* sister greetings */
+#sister
+{
+
+    height: 800px;
+
+}
+
+.outro
+{
+
+    text-align: center;
+    font-size: 40px;
+
+}
+
+#sister-image.image-left
+{
+
+    padding: 120px 50px 50px 150px;
+    text-align: right;
+
+}
+
+#sister-text.text-content
+{
+
+    padding: 50px 200px 50px 50px;
+
+}
+
+.section-title
+{
+
+    font-size: 40px;
+    text-decoration: underline;
+
+}
+
+.image-left
+{
+
+    float: left;
+    width: 40%;
+
+}
+
+.text-content
+{
+
+    display: inline-block;
+    width: 60%;
+
+}
+
+
+/* about */
+#about.image-left
+{
+
+    padding: 10px 50px 50px 150px;
+    text-align: right;
+
+}
+
+#about.text-content
+{
+
+    padding: 50px 200px 100px 50px;
+
+}
+
+#about2.text-content
+{
+
+    padding: 100px 50px 275px 400px;
+    width: 70%;
+
+}
+
+.image-right
+{
+
+    padding: 10px 50px 50px 0px;
+    float: right;
+    text-align: left;
+    width: 30%;
+
+}
+
+.bar
+{
+
+    border: 5px inset #07935C;
+    width: 98%;
+
+}
+
+/* reservations */
+#center
+{
+
+    text-align: center;
+    padding: 50px 150px;
+
+}
+
+.res-buttons
+{
+
+    padding: 0px 50px;
+    width: 100%;
+
+}
+
+/* founders hall */
+.second-title-reservations
+{
+
+    width: 99%;
+    text-align: center;
+    background: #008d36;
+    padding: 15px;
+    display: block;
+    margin: auto;
+    color: #ffffcd;
+    font-style: italic;
+    font-size: 30px;
+    border-radius: 50px;
+
+}
+
+.content-reservations
+{
+
+    text-align: center;
+    margin-bottom: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    color: #008d36;
+    padding: 0 200px;
+    font-size: 20px;
+    list-style: none;
+
+}
+
+.price
+{
+
+    padding-top: 0;
+
+}
+
+#section
+{
+
+    background: ghostwhite;
+    padding: 10px;
+    margin: 20px;
+    display: inline-block;
+    width: 25%;
+    border-radius: 16px;
+    height: auto;
+    text-align: center;
+    box-shadow: 8px 8px 2px 2px #07935C;
+    vertical-align: top;
+
+}
+
+#section h2
+{
+
+    margin-top: 5px;
+    margin-bottom: 0;
+
+}
+
+#reservationform table
+{
+
+    padding: 20px auto;
+    border-spacing: 20px 10px;
+    margin-right: auto;
+
+}
+
+#reservationform input[type="text"],
+#reservationform textarea
+{
+
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+
+}
+
+.purpose
+{
+
+    font-size: 20px;
+    margin-top: 5px;
+
+}
+
+.activitycontainer
+{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+/* users */
+#users
+{
+
+    text-align: center;
+    list-style-position: inside;
+
+}
+
+#user
+{
+
+    background: ghostwhite;
+    padding: 10px;
+    margin: 20px;
+    display: inline-block;
+    width: 30%;
+    border-radius: 16px;
+    height: 825px;
+    text-align: center;
+    box-shadow: 8px 8px 2px 2px #07935C;
+    vertical-align: top;
+
+}
+
+#users table
+{
+
+    text-align: center;
+    border-spacing: 15px 5px;
+    margin: auto;
+
+}
+
+#users h1
+{
+
+    color: darkgreen;
+    font-family: 'Lexend', sans-serif;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: normal;
+    margin-left: 50px;
+    text-decoration: underline;
+
+}
+
+td,
+th,
+#users p,
+#signin tr
+{
+
+    color: darkgreen;
+    font-size: 20px;
+
+}
+
+#user img,
+#section img
+{
+
+    width: auto;
+    height: 369px;
+
+}
+
+.center-align
+{
+
+    text-align: center;
+
+}
+
+/* contact form */
+#contact
+{
+
+    background-image: url("images/Background.jpg");
+    background-size: cover;
+    height: 80vh;
+    width: auto;
+
+}
+
+#contactform
+{
+
+    float: left;
+    background-color: #ffffcdb6;
+    margin: 50px 5px 50px 60px;
+    border: 2px solid green;
+    width: 55%;
+    padding: 30px 50px 50px 50px;
+
+}
+
+#contact table
+{
+
+    padding: 20px auto;
+    border-spacing: 20px 5px;
+
+}
+
+.center
+{
+
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+#full_name
+{
+
+    text-align: left;
+
+}
+
+#contactinfo
+{
+
+    width: 35%;
+    float: right;
+    text-align: left;
+    background-color: #ffffcdb6;
+    margin: 50px 60px 50px 5px;
+    padding: 50px;
+
+}
+
+#contactinfo h1
+{
+
+    color: #008d36;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-top: 0;
+    font-style: italic;
+    font-weight: 700;
+
+}
+
+#contactinfo h2,
+#regconfirm h2
+{
+
+    color: #008d36;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: lighter;
+    text-decoration: underline;
+
+}
+
+#contact h3
+{
+
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    color: #008d36;
+    font-size: 20px;
+
+}
+
+input[type="text"],
+input[type="password"]
+{
+
+    width: 100%;
+    padding: 8px;
+    font-size: 20px;
+    box-sizing: border-box;
+
+}
+
+#message
+{
+
+    width: 500px;
+    padding: 8px;
+    font-size: 20px;
+    box-sizing: border-box;
+    resize: vertical;
+
+}
+
+.buttoncontainer
+{
+
+    text-align: center;
+
+}
+
+#confirminfo
+{
+
+    background-color: #ffffcdcd;
+    padding: 50px 0px;
+    margin: 0;
+    text-align: center;
+
+}
+
+#confirminfo h1
+{
+
+    color: #008d36;
+
+}
+
+/* register */
+#register,
+#signin,
+#reservation
+{
+
+    background-image: url("images/Background.jpg");
+    background-size: cover;
+    height: 80vh;
+    width: auto;
+    padding: 20px;
+
+}
+
+#registercontent,
+#registerconfirm,
+#reservationform
+{
+
+    display: block;
+    background-color: #ffffcdcd;
+    box-shadow: 3px 4px darkgreen;
+    border: 3px solid green;
+    width: 70%;
+    margin: 50px auto;
+    padding: 50px;
+
+}
+
+#contacts table,
+#register table,
+#signin table
+{
+
+    padding: 20px auto;
+    border-spacing: 20px 10px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+input[type="text"],
+input[type="datetime-local"],
+select
+{
+
+    width: 100%;
+    padding: 8px;
+    font-size: 20px;
+    box-sizing: border-box;
+    margin-right: 20px;
+
+}
+
+#regconfirm,
+#contactconfirm
+{
+
+    background: url("images/Background.jpg") no-repeat center center;
+    background-size: cover;
+    height: 80vh;
+    width: auto;
+    padding: 150px;
+
+}
+
+#signin_content
+{
+
+    display: block;
+    background-color: #ffffcdcd;
+    box-shadow: 3px 4px darkgreen;
+    border: 3px solid green;
+    width: 30%;
+    margin: 50px auto;
+    padding: 100px 50px 150px 50px;
+    border-radius: 20px;
+}
+
+#signin h1
+{
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 700;
+
+}
+
+/* footer */
+.footer
+{
+
+    color: #ffffcd;
+    font-style: italic;
+
+}
+
+footer
+{
+
+    background: #008d36;
+    padding: 10px;
+    text-align: center;
+    color: #ffffcd;
+
+}
